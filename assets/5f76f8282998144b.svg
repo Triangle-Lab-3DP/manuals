@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="494" viewBox="0 0 940 494">
+<title>Check the filament tip after unloading</title>
+<defs><g id="tubes"><path id="path" d="M40 0H890M40 -45H330L456 0M40 45H330L456 0M40 90H330L456 0" stroke="#bdd0df" stroke-width="27" fill="none"/><path d="M40 0H890M40 -45H330L456 0M40 45H330L456 0M40 90H330L456 0" stroke="white" stroke-width="17" fill="none"/></g></defs>
+<rect width="940" height="494" fill="#f6f9fc" rx="16"/>
+<g font-family="Arial,sans-serif" font-size="23" fill="#203854">
+<text x="33" y="38" fill="#116c52" font-weight="bold">CLEAR</text><text x="150" y="38">The tip is several centimeters back in its own tube.</text>
+<g transform="translate(0 135)"><use href="#tubes"/><path d="M40 -45H226" stroke="#00795e" stroke-width="12"/><path d="M226 -24V-66M226 -65H453V-20" fill="none" stroke="#00795e" stroke-dasharray="5 4" stroke-width="3"/>
+<path d="M40 45H330L456 0H852" fill="none" stroke="#2169aa" stroke-width="10"/><path d="M872 0l-29 -14v28z" fill="#2169aa"/>
+<text x="520" y="-24">Next color → toolhead</text><text x="520" y="54">Shared tube</text></g>
+<path d="M30 253H910" stroke="#cad7e1" stroke-width="2"/>
+<text x="33" y="289" fill="#a52d2d" font-weight="bold">BLOCKED</text><text x="180" y="289">The previous color still occupies the junction.</text>
+<g transform="translate(0 385)"><use href="#tubes"/><path d="M40 -45H330L456 0H581" fill="none" stroke="#bd392e" stroke-width="12"/><path d="M40 45H330L406 18" fill="none" stroke="#2169aa" stroke-width="10"/>
+<circle cx="456" cy="0" r="27" fill="none" stroke="#bd392e" stroke-width="4"/><text x="519" y="58" fill="#a52d2d">Stop and check for drag.</text></g></g></svg>

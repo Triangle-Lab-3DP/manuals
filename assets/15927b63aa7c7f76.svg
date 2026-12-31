@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 680" width="1040" height="680">
+<title>PTFE tube insertion depth at the slider</title>
+<desc>Measure 18 mm from the fitting entrance to the internal stop. A short insertion leaves a gap where filament can catch.</desc>
+<defs><g id="body" stroke="#29394a" stroke-width="2" stroke-linejoin="round">
+<path fill="#d2dcef" d="M710 -110H980V-36L870 -20H850V-50L830 -70H710Z"/>
+<path fill="#edbd3c" d="M310 -50V-125H350V-95H395Q410 -125 450 -125V-140H625V-100H710V-70H720L730 -60L740 -70H750L760 -60L770 -70H780L790 -60L800 -70H810L820 -60L830 -70V-50Z"/>
+</g>
+<g id="section"><use xlink:href="#body"/><use xlink:href="#body" transform="scale(1 -1)"/></g>
+<g id="tube" stroke="#263f50" stroke-width="2"><path fill="#bce9eb" d="M-805 -50H0V-31H-805M-805 50H0V31H-805"/></g>
+<clipPath id="crop"><rect x="48" y="455" width="944" height="164" rx="12"/></clipPath></defs>
+<rect width="1040" height="680" rx="18" fill="#f6f9fc"/>
+<g font-family="Arial, sans-serif" fill="#173147" font-size="25">
+<text x="48" y="52" fill="#007565" font-weight="bold">Fully seated</text>
+<g transform="translate(0 236)"><use xlink:href="#section"/><use xlink:href="#tube" x="850"/></g>
+<g stroke="#007565" stroke-width="3" fill="none"><path d="M310 47V186M850 47V186M310 60H850"/></g>
+<path fill="#007565" d="M310 60l20 -8v16zM850 60l-20 -8v16z"/>
+<text x="580" y="44" text-anchor="middle" font-size="34" font-weight="bold" fill="#007565">18 mm</text>
+<text x="292" y="124" text-anchor="end">Fitting entrance</text>
+<text x="870" y="91">Internal</text><text x="870" y="119">stop</text>
+<text x="72" y="245" font-weight="bold">PTFE tube</text>
+<text x="471" y="150" font-weight="bold">Push fitting</text>
+<text x="874" y="326">Slider</text>
+<path stroke="#007565" stroke-width="6" d="M850 186v19M850 267v19"/>
+<path stroke="#cbd6df" stroke-width="2" d="M48 400H992"/>
+<text x="48" y="439" fill="#b43126" font-weight="bold">Not fully seated</text>
+<g clip-path="url(#crop)"><g transform="translate(0 537)"><use xlink:href="#section"/><use xlink:href="#tube" x="715"/>
+<path fill="#ffdbd2" stroke="#be382a" stroke-width="3" stroke-dasharray="7 5" d="M715 -50H850V50H715Z"/>
+<path d="M970 0H866Q780 0 724 38" stroke="#b43126" stroke-width="23" fill="none"/>
+<path fill="#b43126" d="M726 22l-10 20 23 0Z"/></g></g>
+<text x="72" y="546">PTFE tube</text>
+<text x="781" y="438" text-anchor="middle" font-weight="bold" fill="#b43126">Gap</text>
+<path d="M781 444V488" stroke="#b43126" stroke-width="3"/>
+<text x="520" y="657" text-anchor="middle" fill="#b43126">The filament tip can catch on the tube edge.</text>
+</g></svg>
