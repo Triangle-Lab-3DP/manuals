@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trianglelab & BLV® | BMCU370 Manuals</title>
+<style>*{box-sizing:border-box}body{margin:0;color:#113447;background:#f5f8f8;font:16px system-ui}header,main{max-width:1040px;margin:auto;padding:26px 5%}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #cadbda}select{font:inherit;padding:8px;color:inherit;background:white;border:1px solid #b7ccc9;border-radius:6px}main{display:grid;grid-template-columns:42% 1fr;gap:5%;align-items:center;padding-top:6vh}img{width:100%;border-radius:12px;max-height:510px;object-fit:cover}small{color:#007065;letter-spacing:.12em;font-weight:700}h1{font-size:clamp(32px,5vw,52px);margin:8px 0 24px}a{display:flex;justify-content:space-between;align-items:center;padding:18px;margin:10px 0;border-radius:9px;background:white;border:1px solid #d5e2e2;color:inherit;text-decoration:none;font-weight:650;font-size:19px}a:after{content:'→'}a:first-of-type,a:hover{background:#006d61;color:white}p{font-size:14px;line-height:1.6}@media(max-width:680px){main{display:block;padding-top:18px}img{height:22vh;margin-bottom:20px}header{padding:16px 5%}select{max-width:42%}a{font-size:17px}}</style>
+<header><b>Trianglelab &nbsp; / &nbsp; BLV®</b><select aria-label="Language"></select></header><main><img src="assets/1c0501b93e693574.jpg" alt="BMCU370"><section><small>BLV® &nbsp; / &nbsp; 370C · 370DM · 370DM Final</small><h1>BMCU370</h1><a href="bmcu370/index.html">Fully assembled · User guide</a><a href="bmcu370/kit/index.html">Kit · Assembly guide</a><a href="bmcu370/firmware/index.html">Firmware guide</a><p><a style="font-size:15px;background:none;color:#006d61;border:0;padding:10px 0" href="https://drive.google.com/drive/folders/1dYsNazSrJIN5qTidwsCf1N9uJCBzEbUZ?usp=drive_link">Downloads · Google Drive</a></p></section></main>
+<script>
+const translations={
+en:['English','Fully assembled · User guide','Kit · Assembly guide','Firmware guide','Downloads'],
+'zh-CN':['简体中文','成品使用说明书','套件组装手册','固件刷写指南','成品资料下载'],
+de:['Deutsch','Fertiggerät · Benutzerhandbuch','Bausatz · Montageanleitung','Firmware-Anleitung','Downloads'],
+fr:['Français','Appareil assemblé · Guide utilisateur','Kit · Guide de montage','Guide du firmware','Téléchargements'],
+it:['Italiano','Unità assemblata · Manuale','Kit · Guida al montaggio','Guida al firmware','Download'],
+es:['Español','Equipo montado · Manual','Kit · Guía de montaje','Guía de firmware','Descargas'],
+ja:['日本語','完成品の使い方','キット組立ガイド','ファームウェアガイド','ダウンロード'],
+ko:['한국어','완제품 사용 설명서','키트 조립 설명서','펌웨어 안내','다운로드'],
+ru:['Русский','Готовое устройство','Сборка комплекта','Прошивка','Загрузки'],
+pl:['Polski','Instrukcja obsługi','Montaż zestawu','Oprogramowanie układowe','Pliki do pobrania'],
+'pt-BR':['Português (Brasil)','Produto montado · Manual','Kit · Guia de montagem','Guia de firmware','Downloads'],
+'pt-PT':['Português (Portugal)','Unidade montada · Manual','Kit · Guia de montagem','Guia de firmware','Transferências']}
+let sel=document.querySelector('select'),key='blv370-full-language',lang='en'
+for(let [k,v] of Object.entries(translations))sel.add(new Option(v[0],k))
+try{lang=localStorage.getItem(key)||lang}catch{}
+sel.value=translations[lang]?lang:'en'
+sel.onchange=()=>{lang=document.documentElement.lang=sel.value;try{localStorage.setItem(key,lang)}catch{}
+document.querySelectorAll('a').forEach((a,i)=>{a.textContent=translations[lang][i+1]+(i===3?' · Google Drive':'');if(i<3)a.href=a.href.split('?')[0]+'?lang='+lang})}
+sel.onchange()</script></html>
